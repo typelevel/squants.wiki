@@ -1,6 +1,6 @@
-A SQUIP is a Squants Improvement Proposal
+The Squants Improvement Process is similar to process used by Typesafe for improving Scala.
 
-SQUIP's are similar to SIP's used by Typesafe for improving Scala.
+Instead of SIP's, we have SQUIP's (SQUants Improvement Proposal)
 
 Here is the current list of SQUIP's:
 
