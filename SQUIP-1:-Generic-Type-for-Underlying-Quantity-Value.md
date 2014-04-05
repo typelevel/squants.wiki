@@ -23,5 +23,5 @@ length.value.isInstanceOf[BigDouble] should be(true)
 Type inference should allow existing code, which uses Double, to continue working as expected.
 
 ## Implementation
-This implementation required to solve what this SQUIP attempts to address is currently being researched.  Initial research suggest that it will not be as simple as just replacing Double with a type parameter.
+The implementation required to solve what this SQUIP attempts to address is currently being researched.  Initial research suggest that it will not be as simple as just replacing Double with a type parameter.
 
