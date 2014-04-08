@@ -6,6 +6,7 @@ Current work in this development version includes:
 * Add the approx method and corresponding =~ operator
 * Refactor equals implementation to support proper comparisons with null values
 * Add conversions for all Quantity types to console initialCommands.
+* Improvements to Money
 
 ### 0.2.3 (Current Release)
 This is the first "pre-release" version.  It includes many features
