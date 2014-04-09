@@ -1,4 +1,4 @@
-### 0.2.4-SNAPSHOT
+### 0.3.0-SNAPSHOT
 This is the version for the currency nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
@@ -7,6 +7,8 @@ Current work in this development version includes:
 * Refactor equals implementation to support proper comparisons with null values
 * Add conversions for all Quantity types to console initialCommands.
 * Improvements to Money
+* UnitOfMeasure simplification
+* Vectors (experimental)
 
 ### 0.2.3 (Current Release)
 This is the first "pre-release" version.  It includes many features
