@@ -9,6 +9,11 @@ Current work in this development version includes:
 * Improvements to Money
 * UnitOfMeasure simplification
 * Vectors (experimental)
+* Additional Units 
+  * Length: Nanometers
+  * Volume: Nanolitres, Microlitres, Centilitres, Decilitres, Hectolitres
+
+Migration Note - The unit Milliliters has been renamed to Millilitres.  Implicits are available for both spellings.
 
 ### 0.2.3 (Current Release)
 This is the first "pre-release" version.  It includes many features
