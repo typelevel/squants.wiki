@@ -1,4 +1,4 @@
-### 0.3.0-SNAPSHOT
+### 0.3.1-SNAPSHOT
 This is the version for the currency nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
@@ -12,8 +12,9 @@ Current work in this development version includes:
 * Additional Units 
   * Length: Nanometers
   * Volume: Nanolitres, Microlitres, Centilitres, Decilitres, Hectolitres
+* Arbitrary Numeric type support for Quantity factory methods - All Quantity factory methods will accept arbitrary numeric types for initial values.  In the current iteration these values will be converted to a Double within the Quantity object.  Nevertheless, this is an important first step to supporting arbitrary numeric types for the underlying value as well.
 
-Migration Note - The unit Milliliters has been renamed to Millilitres.  Implicits are available for both spellings.
+Migration Note - The unit Milliliters has been renamed to Millilitres, which may require a change to user code.  Implicit conversions are available for both spellings.
 
 ### 0.2.3 (Current Release)
 This is the first "pre-release" version.  It includes many features
