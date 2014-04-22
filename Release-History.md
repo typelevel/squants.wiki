@@ -3,7 +3,7 @@ This is the version for the currency nightly build.  It includes all work-in-pro
 
 Current work in this development version includes:
 
-TBD
+* Improved Json Serialization
 
 ### 0.3.3 (Current Release)
 
@@ -19,6 +19,8 @@ TBD
   * Energy: Picojoules, Nanojoules, Microjoules, Millijoules, Kilojoules, Megajoules, Gigajoules, Terajoules
   * Money: MYR
 * Arbitrary Numeric type support for Quantity factory methods - All Quantity factory methods will accept arbitrary numeric types for initial values.  In the current iteration these values will be converted to a Double within the Quantity object.  Nevertheless, this is an important first step to supporting arbitrary numeric types for the underlying value as well.
+
+Thanks to Jeremy Apthorp for his contributions.
 
 Migration Note - The unit Milliliters has been renamed to Millilitres, which may require a change to user code.  Implicit conversions are available for both spellings.
 
