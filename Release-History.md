@@ -1,7 +1,11 @@
-### 0.3.2-SNAPSHOT
+### 0.4.0-SNAPSHOT
 This is the version for the currency nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
+
+TBD
+
+### 0.3.3 (Current Release)
 
 * Add the approx method and corresponding =~ and ~= operators
 * Refactor equals implementation to support proper comparisons with null values
@@ -18,7 +22,7 @@ Current work in this development version includes:
 
 Migration Note - The unit Milliliters has been renamed to Millilitres, which may require a change to user code.  Implicit conversions are available for both spellings.
 
-### 0.2.3 (Current Release)
+### 0.2.3
 This is the first "pre-release" version.  It includes many features
 
 * Over 50 Quantity Types
