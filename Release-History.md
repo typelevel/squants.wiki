@@ -26,8 +26,9 @@ Thanks to Jeremy Apthorp for his contributions.
 Migration Note - The unit Milliliters has been renamed to Millilitres, which may require a change to user code.  Implicit conversions are available for both spellings.
 
 ### 0.2.3
-This is the first "pre-release" version.  It includes many features
 April 6, 2014
+
+This is the first "pre-release" version.  It includes many features
 
 * Over 50 Quantity Types
 * Over 180 Units of Measure
