@@ -6,6 +6,7 @@ Current work in this development version includes:
 * Improved Json Serialization
 
 ### 0.3.3 (Current Release)
+April 22, 2014
 
 * Add the approx method and corresponding =~ and ~= operators
 * Refactor equals implementation to support proper comparisons with null values
@@ -26,6 +27,7 @@ Migration Note - The unit Milliliters has been renamed to Millilitres, which may
 
 ### 0.2.3
 This is the first "pre-release" version.  It includes many features
+April 6, 2014
 
 * Over 50 Quantity Types
 * Over 180 Units of Measure
