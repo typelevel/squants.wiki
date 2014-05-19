@@ -3,33 +3,33 @@ This is the version for the currency nightly build.  It includes all work-in-pro
 
 Current work in this development version includes:
 
-* Add Quantity.toString overload that supports standard number formatting (ie, "%3.2f")
-* Add Price.in method for directly converting a price to a different currency
-* Add Money.toString overload to support 
+* Add `Quantity.toString` overload that supports standard number formatting (ie, "%3.2f")
+* Add `Price.in` method for directly converting a price to a different currency
+* Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
-* Add ≈ as another approx operator
+* Add `≈` as another approx operator
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 
 ### 0.3.3 (Current Release)
 April 22, 2014
 
-* Add the approx method and corresponding =~ and ~= operators
+* Add the `approx` method and corresponding `=~` and `~=` operators
 * Refactor equals implementation to support proper comparisons with null values
 * Add conversions for all Quantity types to console initialCommands.
-* Improvements to Money
+* Improvements to `Money`
 * UnitOfMeasure simplification
 * Vectors (experimental)
 * Additional Units 
-  * Length: Nanometers
-  * Volume: Nanolitres, Microlitres, Centilitres, Decilitres, Hectolitres
-  * Energy: Picojoules, Nanojoules, Microjoules, Millijoules, Kilojoules, Megajoules, Gigajoules, Terajoules
-  * Money: MYR
+  * Length: `Nanometers`
+  * Volume: `Nanolitres`, `Microlitres`, `Centilitres`, `Decilitres`, `Hectolitres`
+  * Energy: `Picojoules`, `Nanojoules`, `Microjoules`, `Millijoules`, `Kilojoules`, `Megajoules`, `Gigajoules`, `Terajoules`
+  * Money: `MYR`
 * Arbitrary Numeric type support for Quantity factory methods - All Quantity factory methods will accept arbitrary numeric types for initial values.  In the current iteration these values will be converted to a Double within the Quantity object.  Nevertheless, this is an important first step to supporting arbitrary numeric types for the underlying value as well.
 
 Thanks to Jeremy Apthorp for his contributions.
 
-Migration Note - The unit Milliliters has been renamed to Millilitres, which may require a change to user code.  Implicit conversions are available for both spellings.
+Migration Note - The unit `Milliliters` has been renamed to `Millilitres`, which may require a change to user code.  Implicit conversions are available for both spellings.
 
 ### 0.2.3
 April 6, 2014
