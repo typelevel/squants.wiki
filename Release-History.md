@@ -3,7 +3,13 @@ This is the version for the currency nightly build.  It includes all work-in-pro
 
 Current work in this development version includes:
 
-* Improved Json Serialization
+* Add Quantity.toString overload that supports standard number formatting (ie, "%3.2f")
+* Add Price.in method for directly converting a price to a different currency
+* Add Money.toString overload to support 
+* Refactor Currencies to be objects rather than vals (no change in usage)
+* Add ≈ as another approx operator
+* Json Serialization - experimental, test code only
+* Generic Quantity Value - experimental, test code only
 
 ### 0.3.3 (Current Release)
 April 22, 2014
