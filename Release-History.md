@@ -1,5 +1,5 @@
 ### 0.4.0-SNAPSHOT
-This is the version for the currency nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
+This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
 
@@ -8,6 +8,7 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
+* Factor out common data and behavior to new `QuantityCompanion` trait - WIP - only implementation is `Mass`
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 
