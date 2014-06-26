@@ -11,6 +11,7 @@ Current work in this development version includes:
 * Factor out common data and behavior to new `QuantityCompanion` trait - WIP - only implementation is `Mass`
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
+* Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
 
 ### 0.3.3 (Current Release)
 April 22, 2014
