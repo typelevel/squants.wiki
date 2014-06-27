@@ -1,4 +1,4 @@
-### 0.4.0-SNAPSHOT
+### 0.4.1-SNAPSHOT
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
@@ -8,10 +8,17 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
-* Factor out common data and behavior to new `QuantityCompanion` trait - WIP - only implementation is `Mass`
+* Factor out common data and behavior to new `QuantityCompanion` trait (WIP - only implementation so far are the quantity types in the mass package)
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
+* Modified all String => Quantity parsers to return Try instead of Either.
+
+#### Migration Note
+
+String parsers no longer return Either[String, _Quantity_] but will return a Try[_Quantity_] instead (where _Quantity_ is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
+
+On failure the Try.failed will contain a QuantityStringParseException which includes the original string to be parsed.  This could be used to recover using an alternative parser.
 
 ### 0.3.3 (Current Release)
 April 22, 2014
