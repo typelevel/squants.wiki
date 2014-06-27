@@ -8,7 +8,7 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
-* Factor out common data and behavior to new `QuantityCompanion` trait (WIP - only implementation so far are the quantity types in the mass package)
+* Factor out common data and behavior to new `QuantityCompanion` trait (WIP - only implementation so far are the quantity types in the mass and energy packages)
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
