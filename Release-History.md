@@ -12,6 +12,7 @@ Current work in this development version includes:
 * Add `≈` as another approx operator
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except Money which currently requires special handling
 * Implemented full `String => Quantity` conversions returning `Try[Quantity]`
+* Add unapply to UnitOfMeasure trait and deprecate existing extractors in its favor.
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
