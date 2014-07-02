@@ -1,20 +1,30 @@
-### Welcome to the Squants Wiki!
+### Welcome to the Squants Wiki
 
-This a "wiki in progress".
+_This a "wiki in progress"_
 
-Currently you can find the following:
+Squants is the Scala API for Quantities, Units of Measure and Dimensional Analysis
 
 * [Release History](https://github.com/garyKeorkunian/squants/wiki/Release-History)
+* Road Map
 * [Squants Improvement Process](https://github.com/garyKeorkunian/squants/wiki/Squants-Improvement-Process)
 
-### Learning to Use Squants
+### Using Squants
 
 * [Type Library Overview](https://github.com/garyKeorkunian/squants/wiki/Type-Library-Overview)
 * [Creating and Initializing Quantity Values](https://github.com/garyKeorkunian/squants/wiki/Creating-and-Initializing-Quantity-Values)
+* Dimensional Type Safety
+* Dimensional Analysis
+* Money and Prices
+* Quantity Ranges
+* Approximations
+* Vector Analysis
+* Creating New Units
+* Creating New Quantity Types
+* Serialization
 
 ### Additional Info
 
-Squants is the Scala API for Quantities, Units of Measure and Dimensional Analysis.  To learn more about these concepts check out these Wikipedia articles:
+To learn more about these concepts behind Squants check out these Wikipedia articles:
 
 * [Physical quantity](https://en.wikipedia.org/wiki/Physical_quantities)
 * [Physical Unit](https://en.wikipedia.org/wiki/Physical_unit)
