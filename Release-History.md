@@ -11,7 +11,7 @@ Current work in this development version includes:
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except Money which currently requires special handling
-* Modified the String => Quantity parsers to return Try instead of Either.
+* Implemented full `String => Quantity` conversions returning `Try[Quantity]`
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
