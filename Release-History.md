@@ -1,4 +1,6 @@
 ### 0.4.1-SNAPSHOT
+Last Updated: July 2, 2014
+
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this development version includes:
