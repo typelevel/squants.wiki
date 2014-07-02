@@ -11,13 +11,13 @@ val mi: Length = UsMiles(10.22)
 ```
 
 ### Parsing Quantity Strings
-Quantities can also be created from appropriately formatted strings using the `Quantity` factory:
+Quantities can also be created from appropriately formatted strings using the Quantity type factory:
 
 ```scala
 Length("10.22 km")
 ```
 
-These calls return a Try that contains the Quantity value on a successful parse.  Otherwise it will fail with a QuantityStringParseException.
+These calls return a `Try` that contains the Quantity value on a successful parse.  Otherwise it will fail with a `QuantityStringParseException`.
 
 ```scala
 val s = Input(...)
