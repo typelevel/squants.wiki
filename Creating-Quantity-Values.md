@@ -36,7 +36,7 @@ val milkPrice: Price[Volume] = USD(4.25) / Gallons(1)
 val energyUsed: Energy = Kilowatts(150) * Hours(3.5)
 ```
 
-## Implicits
+### Implicits
 Implicit conversions (requires import) are used to implement a natural language DSL for defining quantities.
 
 ```scala
