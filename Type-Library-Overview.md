@@ -4,7 +4,7 @@ Squants provides an API for creating quantity values, dimensional expressions an
 
 Quantity Types extends `Quantity` and created from type related factories that extend UnitOfMeaure.
 
-There are 50 quantity types including Mass, Length, Volume, Temperature, Money, etc.
+There are 50 quantity types including `Mass`, `Length`, `Volume`, `Temperature`, `Money`, etc.
 
 Each quantity type has one of more units of measures used for creating and converting quantity values.
 
