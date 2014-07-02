@@ -20,7 +20,7 @@ Current work in this development version includes:
 
 Bug fixes
 
-* Fixed SquareInches.symbol
+* Fixed `SquareInches.symbol`
 
 #### Migration Note
 
