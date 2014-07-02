@@ -1,4 +1,4 @@
-Squants provides a few different ways to created quantity values.
+Squants provides a few different ways to create quantity values.
 
 ### Using UOM Factories
 Creating quantity values with Numeric values is as easy as using the `UnitOfMeasure` factory that the value represents.  For example, when creating values of type `Length`, use the unit that is appropriate for the input value:
