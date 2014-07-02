@@ -13,10 +13,10 @@ Current work in this development version includes:
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
 * Implemented full `String => Quantity` conversions returning `Try[Quantity]` (see Migration Notes below)
 * Added `ElectricCharge` units, `MilliampereHours` and `MilliampereSeconds`
-* Add `unapply` to `UnitOfMeasure` trait and deprecate existing extractors in its favor.
+* Add `unapply` to `UnitOfMeasure` trait and deprecate existing extractors in its favor
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
-* Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
+* Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default
 
 Bug fixes
 
@@ -24,11 +24,17 @@ Bug fixes
 
 #### Migration Note
 
+##### Quantity String Parsing
 String parsers no longer return `Either[String, Q]` but will return a `Try[Q]` instead (where `Q` is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
 
 On failure the `Try.failed` will contain a `QuantityStringParseException` which includes the original string to be parsed.  This could be used to recover using an alternative parser.
 
-The reduction of all types to a single underlying value has resulted in some loss of precision - reflected in the use of more "approximately equal to" tests.  However, this change is a prerequisite to future changes that will support far better precision.
+##### Quantity Value Model Unification
+Quantity types implemented as case classes which stored the ratio components of their value (i.e. `Velocity(length, time)`) have been refactored to have a single underlying value.
+
+This reduction of all types to a single underlying value has resulted in some loss of precision - reflected in the use of more "approximately equal to" tests.  However, this change is a precursor to future work that will support far better precision.
+
+`Temperature` and `Money` remain as exceptions to the prevailing model.
 
 ### 0.3.3 (Current Release)
 April 22, 2014
