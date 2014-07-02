@@ -1,5 +1,6 @@
 WIP - This page will describe the various ways to declare, initialize and create Quantity values.
 
+### Using UOM Factories
 Creating quantity values with Numeric values is as easy as using the `UnitOfMeasure` factory that the value represents.  For example, when creating values of type `Length`, use the unit that is appropriate for the input value:
 
 ```scala
@@ -9,7 +10,8 @@ val ft: Length = Feet(10.22)
 val mi: Length = UsMiles(10.22)
 ```
 
-Quantities can also be created from appropriately formatted strings using the type factory:
+### Parsing Quantity Strings
+Quantities can also be created from appropriately formatted strings using the `Quantity` factory:
 
 ```scala
 Length("10.22 km")
@@ -25,9 +27,23 @@ val length: Length = Length(s) match {
 }
 ```
 
-Quantities can also be created from expressions created from other quantities
+### Dimensional Expression Results
+Quantities can also be created from expressions on other quantities
 
 ```scala
-val forceMarch: Velocity = Length("12 km") / Hours(2.5)
 val speedLimit: Velocity = UsMiles(55) / Hours(1)
+val milkPrice: Price[Volume] = USD(4.25) / Gallons(1)
+val energyUsed: Energy = Kilowatts(150) * Hours(3.5)
 ```
+
+## Implicits
+Implicit conversions (requires import) are used to implement a natural language DSL for defining quantities.
+
+```scala
+val length = 10 meters
+val time = 4.2 hours
+val speedLimit = 55.miles / hour
+val milkPrice = 4.25.dollars / gallon
+val energyUsed = 150.kilowatts * 3.5.hours
+```
+
