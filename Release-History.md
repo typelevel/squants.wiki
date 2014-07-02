@@ -10,8 +10,8 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
-* Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except Money which currently requires special handling
-* Implemented full `String => Quantity` conversions returning `Try[Quantity]`
+* Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
+* Implemented full `String => Quantity` conversions returning `Try[Quantity]` (see Migration Notes below)
 * Added `ElectricCharge` units, `MilliampereHours` and `MilliampereSeconds`
 * Add `unapply` to `UnitOfMeasure` trait and deprecate existing extractors in its favor.
 * Json Serialization - experimental, test code only
