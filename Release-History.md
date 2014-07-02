@@ -24,11 +24,11 @@ Bug fixes
 
 #### Migration Note
 
-String parsers no longer return Either[String, _Quantity_] but will return a Try[_Quantity_] instead (where _Quantity_ is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
+String parsers no longer return `Either[String, Q]` but will return a `Try[Q]` instead (where `Q` is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
 
-On failure the Try.failed will contain a QuantityStringParseException which includes the original string to be parsed.  This could be used to recover using an alternative parser.
+On failure the `Try.failed` will contain a `QuantityStringParseException` which includes the original string to be parsed.  This could be used to recover using an alternative parser.
 
-The reduction of all types to a single underlying value has resulted in some loss of precision - reflected in the new "approx" tests.  However, this change is on the road map to changes that will allow for higher levels of precision.
+The reduction of all types to a single underlying value has resulted in some loss of precision - reflected in the use of more "approximately equal to" tests.  However, this change is a prerequisite to future changes that will support far better precision.
 
 ### 0.3.3 (Current Release)
 April 22, 2014
