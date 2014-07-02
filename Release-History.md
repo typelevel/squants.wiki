@@ -8,11 +8,11 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
-* Factor out common data and behavior to new `QuantityCompanion` trait (WIP - only implementation so far are the quantity types in the space, mass, thermal, energy, electro and photo packages, and Time)
+* Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except Money which currently requires special handling
+* Modified the String => Quantity parsers to return Try instead of Either.
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default.
-* Modified all String => Quantity parsers to return Try instead of Either.
 
 Bug fixes
 
@@ -23,6 +23,8 @@ Bug fixes
 String parsers no longer return Either[String, _Quantity_] but will return a Try[_Quantity_] instead (where _Quantity_ is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
 
 On failure the Try.failed will contain a QuantityStringParseException which includes the original string to be parsed.  This could be used to recover using an alternative parser.
+
+The reduction of all types to a single underlying value has resulted in some loss of precision - reflected in the new "approx" tests.  However, this change is on the road map to changes that will allow for higher levels of precision.
 
 ### 0.3.3 (Current Release)
 April 22, 2014
