@@ -1,4 +1,4 @@
-WIP - This page will describe the various ways to declare, initialize and create Quantity values.
+Squants provides a few different ways to created quantity values.
 
 ### Using UOM Factories
 Creating quantity values with Numeric values is as easy as using the `UnitOfMeasure` factory that the value represents.  For example, when creating values of type `Length`, use the unit that is appropriate for the input value:
@@ -37,7 +37,7 @@ val energyUsed: Energy = Kilowatts(150) * Hours(3.5)
 ```
 
 ### Implicits
-Implicit conversions (requires import) are used to implement a natural language DSL for defining quantities.
+Implicit conversions are available that provide a natural language DSL for defining quantities.
 
 ```scala
 val length = 10 meters
@@ -45,5 +45,5 @@ val time = 4.2 hours
 val speedLimit = 55.miles / hour
 val milkPrice = 4.25.dollars / gallon
 val energyUsed = 150.kilowatts * 3.5.hours
+val weight = "50 lb" toMass  // Not yet available on all types - may be deprecated from existing types
 ```
-
