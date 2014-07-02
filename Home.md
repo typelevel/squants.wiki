@@ -1,4 +1,4 @@
-**Welcome to the Squants Wiki!**
+### Welcome to the Squants Wiki!
 
 This a "wiki in progress".
 
@@ -7,7 +7,10 @@ Currently you can find the following:
 * [Release History](https://github.com/garyKeorkunian/squants/wiki/Release-History)
 * [Squants Improvement Process](https://github.com/garyKeorkunian/squants/wiki/Squants-Improvement-Process)
 
-In the future, look for How-To's
+### Learning to Use Squants
+
+* [Type Library Overview](https://github.com/garyKeorkunian/squants/wiki/Type-Library-Overview)
+* [Creating and Initializing Quantity Values](https://github.com/garyKeorkunian/squants/wiki/Creating-and-Initializing-Quantity-Values)
 
 ### Additional Info
 
