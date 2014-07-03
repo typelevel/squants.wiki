@@ -9,6 +9,7 @@ Current work in this development version includes:
 * Add `Price.in` method for directly converting a price to a different currency
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
+* Add MoneyNumeric
 * Add `≈` as another approx operator
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
 * Implement `String => Quantity` parsing conversions returning `Try[Quantity]` for all existing types (see Migration Notes below)
