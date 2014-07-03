@@ -8,7 +8,12 @@ val m: Length = Meters(10.22)
 val km: Length = Kilometers(10.22)
 val ft: Length = Feet(10.22)
 val mi: Length = UsMiles(10.22)
+
+val kg: Mass = Kilograms(10.22)
+val speed: Velocity = UsMilesPerHour(55)
 ```
+
+These methods will accept any value of a type `T` where there is an implicit `Numeric[T]` in scope.  In the current implementation, that value is converted to a `Double` for underlying quantity value.
 
 ### Parsing Quantity Strings
 Quantities can also be created from appropriately formatted strings using the Quantity type factory:
