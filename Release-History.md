@@ -1,5 +1,5 @@
 ### 0.4.1-SNAPSHOT
-Last Updated: July 2, 2014
+Last Updated: July 3, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -11,8 +11,9 @@ Current work in this development version includes:
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add `≈` as another approx operator
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
-* Implemented full `String => Quantity` conversions returning `Try[Quantity]` (see Migration Notes below)
-* Added `ElectricCharge` units, `MilliampereHours` and `MilliampereSeconds`
+* Implement `String => Quantity` parsing conversions returning `Try[Quantity]` for all existing types (see Migration Notes below)
+* Additional Units:
+  * ElectricCharge: `MilliampereHours`, `MilliampereSeconds`
 * Add `unapply` to `UnitOfMeasure` trait and deprecate existing extractors in its favor
 * Json Serialization - experimental, test code only
 * Generic Quantity Value - experimental, test code only
@@ -25,7 +26,7 @@ Bug fixes
 #### Migration Note
 
 ##### Quantity String Parsing
-String parsers no longer return `Either[String, Q]` but will return a `Try[Q]` instead (where `Q` is the specific quantity type).  For example, `Mass("10 kg")` will return a Try[Mass].
+String parsers no longer return `Either[String, Q]` but will return a `Try[Q]` instead (where `Q` is the specific quantity type).  For example, `Mass("10 kg")` will return a `Try[Mass]`.
 
 On failure the `Try.failed` will contain a `QuantityStringParseException` which includes the original string to be parsed.  This could be used to recover using an alternative parser.
 
