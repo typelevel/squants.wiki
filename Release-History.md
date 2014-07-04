@@ -1,5 +1,5 @@
 ### 0.4.1-SNAPSHOT
-Last Updated: July 3, 2014
+Last Updated: July 4, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -10,7 +10,9 @@ Current work in this development version includes:
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
 * Add MoneyNumeric
+* Add Comparisons for cross-currency Money values (`==#`, `!=#`, `<#`, `<=#`, `>#`, `>=#`)
 * Add `≈` as another approx operator
+* Add SquantifiedBigDecimal, remove SquantifiedNumeric
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
 * Implement `String => Quantity` parsing conversions returning `Try[Quantity]` for all existing types (see Migration Notes below)
 * Additional Units:
