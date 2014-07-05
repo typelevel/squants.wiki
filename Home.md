@@ -24,7 +24,7 @@ Squants is the Scala API for Quantities, Units of Measure and Dimensional Analys
 
 #### Additional Info
 
-To learn more about these concepts behind Squants check out these Wikipedia articles:
+To learn more about the domain Squants addresses check out these Wikipedia articles:
 
 * [Physical quantity](https://en.wikipedia.org/wiki/Physical_quantities)
 * [Physical Unit](https://en.wikipedia.org/wiki/Physical_unit)
