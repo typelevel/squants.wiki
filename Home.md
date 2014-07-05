@@ -5,7 +5,7 @@ _This a "wiki in progress"_
 Squants is the Scala API for Quantities, Units of Measure and Dimensional Analysis
 
 * [Release History](https://github.com/garyKeorkunian/squants/wiki/Release-History)
-* Road Map
+* [Road Map](https://github.com/garyKeorkunian/squants/wiki/Road-Map)
 * [Squants Improvement Process](https://github.com/garyKeorkunian/squants/wiki/Squants-Improvement-Process)
 
 ### Using Squants
