@@ -4,7 +4,12 @@ Last Updated: July 6, 2014
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
-* No changes yet
+* Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
+
+#### Migration Notes
+The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` will only affect user code where new `Quantity` or `UnitOfMeasure` types have been created.  That code should only need to be updated to reflect the new names.  Code that only uses built-in quantities and units should not be affected.
+
+***
 
 ### 0.4.2 (Current Release)
 July 6, 2014
@@ -48,6 +53,8 @@ This reduction of all types to a single underlying value has resulted in some lo
 
 `Temperature` and `Money` remain as exceptions to the prevailing model.
 
+***
+
 ### 0.3.3
 April 22, 2014
 
@@ -67,6 +74,8 @@ April 22, 2014
 Thanks to Jeremy Apthorp for his contributions.
 
 Migration Note - The unit `Milliliters` has been renamed to `Millilitres`, which may require a change to user code.  Implicit conversions are available for both spellings.
+
+***
 
 ### 0.2.3
 April 6, 2014
