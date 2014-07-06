@@ -1,16 +1,21 @@
 ### 0.4.1-SNAPSHOT
-Last Updated: July 4, 2014
+Last Updated: July 6, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
-Current work in this development version includes:
+Current work in this version includes:
 
-* Add `Quantity.toString` overload that supports standard number formatting (ie, "%3.2f")
+##### Improvements to Market
 * Add `Price.in` method for directly converting a price to a different currency
+* Add `Price.toString(unit)` method to support formatting in a specific unit
 * Add `Money.toString` overload to support formatting in a different currency
 * Refactor Currencies to be objects rather than vals (no change in usage)
+* Add `Currency./` method for creating exchange rates
 * Add MoneyNumeric
 * Add Comparisons for cross-currency Money values (`==#`, `!=#`, `<#`, `<=#`, `>#`, `>=#`)
+
+##### Other General Improvements
+* Add `Quantity.toString` overload that supports standard number formatting (ie, "%3.2f")
 * Add `≈` as another approx operator
 * Add SquantifiedBigDecimal, remove SquantifiedNumeric
 * Factor out common data and behavior to new `QuantityCompanion` trait - implemented for all data types except `Money` which currently requires special handling
@@ -22,8 +27,7 @@ Current work in this development version includes:
 * Generic Quantity Value - experimental, test code only
 * Add support for Scala cross-version builds (2.10 and 2.11) with 2.11.1 as the default
 
-Bug fixes
-
+##### Bug fixes
 * Fixed `SquareInches.symbol`
 
 #### Migration Note
