@@ -1,9 +1,13 @@
-### 0.4.1-SNAPSHOT
+### 0.5.0-SNAPSHOT
 Last Updated: July 6, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
+* No changes yet
+
+### 0.4.2 (Current Release)
+July 6, 2014
 
 ##### Improvements to Market
 * Add `Price.in` method for directly converting a price to a different currency
@@ -44,7 +48,7 @@ This reduction of all types to a single underlying value has resulted in some lo
 
 `Temperature` and `Money` remain as exceptions to the prevailing model.
 
-### 0.3.3 (Current Release)
+### 0.3.3
 April 22, 2014
 
 * Add the `approx` method and corresponding `=~` and `~=` operators
