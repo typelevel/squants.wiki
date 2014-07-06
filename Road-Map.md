@@ -1,6 +1,5 @@
 The following features and improvements are planned for the 1.0 release
 
-* Validate and improve Money and FX Support
 * Dimension Conversion of Vectors - [Issue #77](https://github.com/garyKeorkunian/squants/issues/77)
 * Additional Quantity Types, Units and Dimensional Conversions
 * Optimize Performance and / or Conversion Precisions
