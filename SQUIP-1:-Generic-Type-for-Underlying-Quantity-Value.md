@@ -17,7 +17,7 @@ The goal is to allow users to select the value type within their code.  This wil
 val lengthDouble: Length[Double] = Kilometers(100.0)
 length.value.isInstanceOf[Double] should be(true)
 val lengthBigDecimal: Length[BigDecimal] = Kilometers(BigDecimal(100.0))
-length.value.isInstanceOf[BigDouble] should be(true)
+length.value.isInstanceOf[BigDecimal] should be(true)
 ```
 
 Type inference should allow existing code, which uses Double, to continue working as expected.
