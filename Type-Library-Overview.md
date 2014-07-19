@@ -1,12 +1,49 @@
-WIP - When complete these page will describe the Squants type library and provide a complete listing of Quantity types and their corresponding Units of Measure.
-
-Squants provides an API for creating quantity values, dimensional expressions and unit conversions.
-
-Quantity Types extends `Quantity` and created from type related factories that extend UnitOfMeaure.
-
-There are 50 quantity types including `Mass`, `Length`, `Volume`, `Temperature`, `Money`, etc.
-
-Each quantity type has one of more units of measures used for creating and converting quantity values.
-
-For example, the Quantity type `Length` has several units including `Meters` and metric multiples, `Feet`, `UsMiles` and more.
-
+|Package | Quantity Dimension | Units of Measure                                            |
+|--------|-----------|----------------------------------------------------------------------|
+|electro |Capacitance|Farads, Kilofarads, Microfarads, Millifarads, Nanofarads, Picofarads|
+|        |Conductivity|SiemensPerMeter|
+|        |ElectricalConductance|Siemens|
+|        |ElectricalResistance|Ohms, Nanohms, Microohms, Milliohms, Kilohms, Megohms, Gigohms|
+|        |ElectricCharge|Coulombs, Picocoulombs, Nanocoulombs, Microcoulombs, Millicoulombs, Abcoulombs, AmpereHours, MilliampereHours, MilliampereSeconds|
+|        |ElectricCurrent|Amperes, Milliamperes|
+|        |ElectricPotential|Volts, Microvolts, Millivolts, Kilovolts, Megavolts|
+|        |Inductance|Henry|
+|        |MagneticFlux|Webers|
+|        |MagneticFluxDensity|Teslas|
+|        |Resistivity|OhmMeters|
+|energy  |Energy|WattHours, KilowattHours, MegawattHours, GigawattHours, Joules, Picojoules, Nanojoules, Microjoules, Millijoules, Kilojoules, Megajoules, Gigajoules, Terajoules,   BritishThermalUnits, MBtus, MMBtus|
+|        |EnergyDensity|JoulesPerCubicMeter|
+|        |Power|Watts, Milliwatts, Kilowatts, Megawatts, Gigawatts, BtusPerHour|
+|        |PowerRamp|WattsPerHour, KilowattsPerHour, MegawattsPerHour, GigawattsPerHour|
+|        |SpecificEnergy|Grays|
+|market  |Money|USD, ARS, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, INR, JPY, KRW, MXN, MYR, NOK, NZD, RUB, SEK, XAG, XAU, BTC|
+|mass    |AreaDensity|KilogramsPerSquareMeter|
+|        |ChemicalAmount|Moles, PoundMoles|
+|        |Density|KilogramsPerCubicMeter|
+|        |Mass|Micrograms, Milligrams, Grams, Kilograms, Tonnes, Pounds, Ounces|
+|motion  |Acceleration|FeetPerSecondSquared, MetersPerSecondSquared, UsMilesPerHourSquared, EarthGravities|
+|        |AngularVelocity|RadiansPerSecond, DegreesPerSecond, GradsPerSecond, TurnsPerSecond|
+|        |Force|Newtons|
+|        |Jerk|MetersPerSecondCubed, FeetPerSecondCubed|
+|        |MassFlowRate|KilogramsPerSecond|
+|        |Momentum|NewtonSeconds|
+|        |Pressure|Pascals, Bars, PoundsPerSquareInch, StandardAtmospheres|
+|        |Velocity|MetersPerSecond, FeetPerSecond, KilometersPerHour, UsMilesPerHour, InternationalMilesPerHour, Knots
+|        |VolumeFlowRate|CubicMetersPerSecond, GallonsPerDay, GallonsPerHour, GallonsPerMinute, GallonsPerSecond|
+|        |Yank|NewtonsPerSecond|
+|photo   |Illuminance|Lux|
+|        |Luminance|CandelasPerSquareMeter|
+|        |LuminousEnergy|LumenSeconds|
+|        |LuminousExposure|LuxSeconds|
+|        |LuminousFlux|Lumens|
+|        |LuminousIntensity|Candelas|
+|radio   |Irradiance|WattsPerSquareMeter|
+|        |Radiance|WattsPerSteradianPerSquareMeter|
+|        |RadiantIntensity|WattsPerSteradian|
+|        |SpectralIntensity|WattsPerSteradianPerMeter|
+|        |SpectralPower|WattsPerMeter|
+|space   |Angle|Radians, Degrees, Gradians, Turns, Arcminutes, Arcseconds|
+|        |Area|SquareMeters, SquareCentimeters, SquareKilometers, SquareUsMiles, SquareYards, SquareFeet, SquareInches, Hectares, Acres, Barnes|
+|        |Length|Nanometers, Microns, Millimeters, Centimeters, Decimeters, Meters, Decameters, Hectometers, Kilometers, Inches, Feet, Yards, UsMiles, InternationalMiles, NauticalMiles, AstronomicalUnits, LightYears|
+|        |SolidAngle|SquareRadians|
+|        |Volume|CubicMeters, Litres, Nanolitres, Microlitres, Millilitres, Centilitres, Decilitres, Hectolitres, CubicMiles, CubicYards, CubicFeet, CubicInches, UsGallons, UsQuarts, UsPints, UsCups, FluidOunces, Tablespoons, Teaspoons|
