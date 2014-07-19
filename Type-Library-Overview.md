@@ -6,7 +6,7 @@
 |        |ElectricalConductance|Siemens|
 |        |ElectricalResistance|Ohms, Nanohms, Microohms, Milliohms, Kilohms, Megohms, Gigohms|
 |        |ElectricCharge|Coulombs, Picocoulombs, Nanocoulombs, Microcoulombs, Millicoulombs, Abcoulombs, AmpereHours, MilliampereHours, MilliampereSeconds|
-|        |ElectricCurrent|Amperes, Milliamperes|
+|        |ElectricCurrent|**Amperes**, Milliamperes|
 |        |ElectricPotential|Volts, Microvolts, Millivolts, Kilovolts, Megavolts|
 |        |Inductance|Henry|
 |        |MagneticFlux|Webers|
@@ -19,9 +19,9 @@
 |        |SpecificEnergy|Grays|
 |market  |Money|USD, ARS, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, INR, JPY, KRW, MXN, MYR, NOK, NZD, RUB, SEK, XAG, XAU, BTC|
 |mass    |AreaDensity|KilogramsPerSquareMeter|
-|        |ChemicalAmount|Moles, PoundMoles|
+|        |ChemicalAmount|**Moles**, PoundMoles|
 |        |Density|KilogramsPerCubicMeter|
-|        |Mass|Micrograms, Milligrams, Grams, Kilograms, Tonnes, Pounds, Ounces|
+|        |Mass|Micrograms, Milligrams, Grams, **Kilograms**, Tonnes, Pounds, Ounces|
 |motion  |Acceleration|FeetPerSecondSquared, MetersPerSecondSquared, UsMilesPerHourSquared, EarthGravities|
 |        |AngularVelocity|RadiansPerSecond, DegreesPerSecond, GradsPerSecond, TurnsPerSecond|
 |        |Force|Newtons|
@@ -37,7 +37,7 @@
 |        |LuminousEnergy|LumenSeconds|
 |        |LuminousExposure|LuxSeconds|
 |        |LuminousFlux|Lumens|
-|        |LuminousIntensity|Candelas|
+|        |LuminousIntensity|**Candelas**|
 |radio   |Irradiance|WattsPerSquareMeter|
 |        |Radiance|WattsPerSteradianPerSquareMeter|
 |        |RadiantIntensity|WattsPerSteradian|
@@ -45,10 +45,12 @@
 |        |SpectralPower|WattsPerMeter|
 |space   |Angle|Radians, Degrees, Gradians, Turns, Arcminutes, Arcseconds|
 |        |Area|SquareMeters, SquareCentimeters, SquareKilometers, SquareUsMiles, SquareYards, SquareFeet, SquareInches, Hectares, Acres, Barnes|
-|        |Length|Nanometers, Microns, Millimeters, Centimeters, Decimeters, Meters, Decameters, Hectometers, Kilometers, Inches, Feet, Yards, UsMiles, InternationalMiles, NauticalMiles, AstronomicalUnits, LightYears|
+|        |Length|Nanometers, Microns, Millimeters, Centimeters, Decimeters, **Meters**, Decameters, Hectometers, Kilometers, Inches, Feet, Yards, UsMiles, InternationalMiles, NauticalMiles, AstronomicalUnits, LightYears|
 |        |SolidAngle|SquareRadians|
 |        |Volume|CubicMeters, Litres, Nanolitres, Microlitres, Millilitres, Centilitres, Decilitres, Hectolitres, CubicMiles, CubicYards, CubicFeet, CubicInches, UsGallons, UsQuarts, UsPints, UsCups, FluidOunces, Tablespoons, Teaspoons|
-|thermal |Temperature|Kelvin, Celsius, Fahrenheit|
+|thermal |Temperature|**Kelvin**, Celsius, Fahrenheit|
 |        |ThermalCapacity|JoulesPerKelvin|
 |time    |Frequency|Hertz, Kilohertz, Megahertz, Gigahertz, Terahertz, RevolutionsPerMinute|
-|        |Time|Microseconds, Milliseconds, Seconds, Minutes, Hours, Days|
+|        |Time|Microseconds, Milliseconds, **Seconds**, Minutes, Hours, Days|
+
+SI Units in **Bold**
