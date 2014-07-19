@@ -10,7 +10,7 @@ Squants is the Scala API for Quantities, Units of Measure and Dimensional Analys
 
 #### Using Squants
 
-* [Type Library Overview](https://github.com/garyKeorkunian/squants/wiki/Type-Library-Overview)
+* [Quantity and Unit of Measure Reference](https://github.com/garyKeorkunian/squants/wiki/Quantity-and-Unit-of-Measure-Reference)
 * [Creating and Initializing Quantity Values](https://github.com/garyKeorkunian/squants/wiki/Creating-and-Initializing-Quantity-Values)
 * Dimensional Type Safety
 * Dimensional Analysis
