@@ -1,13 +1,21 @@
-### 0.5.0-SNAPSHOT
-Last Updated: July 6, 2014
+### 0.5.1-SNAPSHOT
+Last Updated: November 30, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
+* Improvements to `TimeIntegral` and `TimeDerivative` traits
+* Addition of `TimeSquared`, an intermediate non-quantity value, and `SecondTimeDerivative`, `SecondTimeIntegral` traits, all in support of second order time derivatives conversions.
+* Addition of `KineticEnergy` method which takes `m: Mass` and `v: Velocity` and applies the conversion (m, v) => 1/2(m * v * v), yielding an `Energy` value.
+
 
 #### Migration Notes
 The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` will only affect user code where new `Quantity` or `UnitOfMeasure` types have been created.  That code should only need to be updated to reflect the new names.  Code that only uses built-in quantities and units should not be affected.
+
+Modifications to the `TimeIntegral` and `TimeDerivative` hide the previously visible `change` and `time` fields, which are generally not useful in user code, but may affect Quantity implementations. In addition the TimeIntegral./() implementations have been replaced a standard implementation within the trait.
+
+The `ElementaryConstant` value has been moved to the `electro` package.
 
 ***
 
