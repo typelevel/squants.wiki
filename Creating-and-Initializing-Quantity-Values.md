@@ -13,7 +13,7 @@ val kg: Mass = Kilograms(10.22)
 val speed: Velocity = UsMilesPerHour(55)
 ```
 
-These methods will accept any value of a type `T` where there is an implicit `Numeric[T]` in scope.  In the current implementation, that value is converted to a `Double` for underlying quantity value.
+These methods will accept any value of a type `T` where there has an implicit `Numeric[T]` in scope.  In the current implementation, that value is converted to a `Double` for the underlying quantity value.
 
 ### Parsing Quantity Strings
 Quantities can also be created from appropriately formatted strings using the Quantity type factory:
