@@ -13,7 +13,7 @@ Current work in this version includes:
 #### Migration Notes
 The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` will only affect user code where new `Quantity` or `UnitOfMeasure` types have been created.  That code should only need to be updated to reflect the new names.  Code that only uses built-in quantities and units should not be affected.
 
-Modifications to the `TimeIntegral` and `TimeDerivative` hide the previously visible `change` and `time` fields, which are generally not useful in user code, but may affect Quantity implementations. In addition the TimeIntegral./() implementations have been replaced a standard implementation within the trait.
+Modifications to the `TimeIntegral` and `TimeDerivative` hide the previously visible `change` and `time` fields, which are generally not useful in user code, but may affect Quantity implementations. In addition the TimeIntegral./() implementations have been replaced by a standard implementation within the trait.
 
 The `ElementaryConstant` value has been moved to the `electro` package.
 
