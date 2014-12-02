@@ -1,5 +1,5 @@
 ### 0.5.1-SNAPSHOT
-Last Updated: November 30, 2014
+Last Updated: December 2, 2014
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -7,7 +7,9 @@ Current work in this version includes:
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
 * Improvements to `TimeIntegral` and `TimeDerivative` traits
 * Addition of `TimeSquared`, an intermediate non-quantity value, and `SecondTimeDerivative`, `SecondTimeIntegral` traits, all in support of second order time derivatives conversions.
-* Addition of `KineticEnergy` method which takes `m: Mass` and `v: Velocity` and applies the conversion (m, v) => 1/2(m * v * v), yielding an `Energy` value.
+* Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * vVelocity yielding an `Energy` value.
+* Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
+* Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
 
 
 #### Migration Notes
