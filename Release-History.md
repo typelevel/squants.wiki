@@ -10,6 +10,7 @@ Current work in this version includes:
 * Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * vVelocity yielding an `Energy` value.
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
+* Addition of `MassFlowRate` units `PoundsPerSecond` and `KilopoundsPerHour`
 
 
 #### Migration Notes
