@@ -1,16 +1,26 @@
-### 0.5.1-SNAPSHOT
-Last Updated: December 2, 2014
+### 0.5.2-SNAPSHOT
+Last Updated: April 24, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
+* Enhance Quantity model to preserve the unit used in creating the value
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
+* Rename QuantityCompanion to Dimension
+* Rename Quantity.valueUnit to unit
+* Add dimension value to Quantity
 * Improvements to `TimeIntegral` and `TimeDerivative` traits
 * Addition of `TimeSquared`, an intermediate non-quantity value, and `SecondTimeDerivative`, `SecondTimeIntegral` traits, all in support of second order time derivatives conversions.
 * Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * vVelocity yielding an `Energy` value.
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
 * Addition of `MassFlowRate` units `PoundsPerSecond` and `KilopoundsPerHour`
+* Normalize Temperature model
+* Enhance to UnitOfMeasure model to include primaryUnit and siUnit
+* Simplify Json Serializers in experimental.test
+* Removed redundant toString methods from a few classes
+* Update Length/Area/Volume operations to be unit-sensitive
+* Rename CubicMiles to CubicUsMiles
 
 
 #### Migration Notes
@@ -19,6 +29,12 @@ The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` w
 Modifications to the `TimeIntegral` and `TimeDerivative` hide the previously visible `change` and `time` fields, which are generally not useful in user code, but may affect Quantity implementations. In addition the TimeIntegral./() implementations have been replaced by a standard implementation within the trait.
 
 The `ElementaryConstant` value has been moved to the `electro` package.
+
+The renaming of CubicUsMiles may require user code to be updated.
+
+The update to the Quantity model - to preserve the unit used when creating, and rename valueUnit->unit - may affect some users that were accessing the valueUnit directly.  Which should generally not be used directly access by user code.  This will affect user code used to create new Dimensions, Quantities and Units.
+
+
 
 ***
 
