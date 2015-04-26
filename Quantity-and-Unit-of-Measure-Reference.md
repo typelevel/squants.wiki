@@ -15,7 +15,7 @@
 |energy  |Energy|WattHours, KilowattHours, MegawattHours, GigawattHours, Joules, Picojoules, Nanojoules, Microjoules, Millijoules, Kilojoules, Megajoules, Gigajoules, Terajoules,   BritishThermalUnits, MBtus, MMBtus|
 |        |EnergyDensity|JoulesPerCubicMeter|
 |        |Power|Watts, Milliwatts, Kilowatts, Megawatts, Gigawatts, BtusPerHour|
-|        |PowerRamp|WattsPerHour, KilowattsPerHour, MegawattsPerHour, GigawattsPerHour|
+|        |PowerRamp|WattsPerHour, WattsPerMinute, KilowattsPerHour, KilowattsPerMinute, MegawattsPerHour, GigawattsPerHour|
 |        |SpecificEnergy|Grays|
 |market  |Money|USD, ARS, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, INR, JPY, KRW, MXN, MYR, NOK, NZD, RUB, SEK, XAG, XAU, BTC|
 |mass    |AreaDensity|KilogramsPerSquareMeter|
@@ -26,7 +26,7 @@
 |        |AngularVelocity|RadiansPerSecond, DegreesPerSecond, GradsPerSecond, TurnsPerSecond|
 |        |Force|Newtons|
 |        |Jerk|MetersPerSecondCubed, FeetPerSecondCubed|
-|        |MassFlowRate|KilogramsPerSecond|
+|        |MassFlowRate|KilogramsPerSecond, PoundsPerSecond, KilopoundsPerHour|
 |        |Momentum|NewtonSeconds|
 |        |Pressure|Pascals, Bars, PoundsPerSquareInch, StandardAtmospheres|
 |        |Velocity|MetersPerSecond, FeetPerSecond, KilometersPerHour, UsMilesPerHour, InternationalMilesPerHour, Knots
@@ -47,10 +47,10 @@
 |        |Area|SquareMeters, SquareCentimeters, SquareKilometers, SquareUsMiles, SquareYards, SquareFeet, SquareInches, Hectares, Acres, Barnes|
 |        |Length|Nanometers, Microns, Millimeters, Centimeters, Decimeters, **Meters**, Decameters, Hectometers, Kilometers, Inches, Feet, Yards, UsMiles, InternationalMiles, NauticalMiles, AstronomicalUnits, LightYears|
 |        |SolidAngle|SquareRadians|
-|        |Volume|CubicMeters, Litres, Nanolitres, Microlitres, Millilitres, Centilitres, Decilitres, Hectolitres, CubicMiles, CubicYards, CubicFeet, CubicInches, UsGallons, UsQuarts, UsPints, UsCups, FluidOunces, Tablespoons, Teaspoons|
+|        |Volume|CubicMeters, Litres, Nanolitres, Microlitres, Millilitres, Centilitres, Decilitres, Hectolitres, CubicUsMiles, CubicYards, CubicFeet, CubicInches, UsGallons, UsQuarts, UsPints, UsCups, FluidOunces, Tablespoons, Teaspoons|
 |thermal |Temperature|**Kelvin**, Celsius, Fahrenheit|
 |        |ThermalCapacity|JoulesPerKelvin|
 |time    |Frequency|Hertz, Kilohertz, Megahertz, Gigahertz, Terahertz, RevolutionsPerMinute|
 |        |Time|Microseconds, Milliseconds, **Seconds**, Minutes, Hours, Days|
 
-SI Units in **Bold**
+SI Base Units in **Bold**
