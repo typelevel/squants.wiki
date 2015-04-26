@@ -16,12 +16,12 @@ Current work in this version includes:
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
 * Addition of `MassFlowRate` units `PoundsPerSecond` and `KilopoundsPerHour`
-* Normalize Temperature model
-* Enhance to UnitOfMeasure model to include primaryUnit and siUnit
-* Simplify Json Serializers in experimental.test
-* Removed redundant toString methods from a few classes
-* Update Length/Area/Volume operations to be unit-sensitive
-* Rename CubicMiles to CubicUsMiles
+* Normalize `Temperature` model
+* Enhance to `UnitOfMeasure` model to include primaryUnit and siUnit
+* Simplify Json Serializers in `experimental.test`
+* Removed redundant `toString` methods from a few classes
+* Update `Length`/`Area`/`Volume` operations to be unit-sensitive
+* Rename `CubicMiles` to `CubicUsMiles`
 
 
 #### Migration Notes
