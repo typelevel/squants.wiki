@@ -14,7 +14,7 @@ Current work in this version includes:
 * Improvements to `TimeIntegral` and `TimeDerivative` traits
 * Addition of `TimeSquared`, an intermediate non-quantity value, and `SecondTimeDerivative`, `SecondTimeIntegral` traits, all in support of second order time derivatives conversions.
 * Addition of `Acceleration.analyze()` method - a candidate for a generic SecondTimeDerivative feature.
-* Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * vVelocity yielding an `Energy` value.
+* Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * Velocity) yielding an `Energy` value.
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
 * Addition of `MassFlow` units `PoundsPerSecond` and `KilopoundsPerHour`
@@ -35,7 +35,7 @@ Modifications to the `TimeIntegral` and `TimeDerivative` hide the previously vis
 
 The `ElementaryConstant` value has been moved to the `electro` package.
 
-The renaming of CubicUsMiles may require user code to be updated.
+The renaming of Dimension, MassFlow, VolumeFlow, and CubicUsMiles may require user code to be updated.
 
 The update to the Quantity model - to preserve the unit used when creating, and rename valueUnit->unit - may affect some users that were accessing the valueUnit directly.  Which should generally not be used directly access by user code.  This will affect user code used to create new Dimensions, Quantities and Units.
 
