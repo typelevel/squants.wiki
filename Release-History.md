@@ -6,22 +6,27 @@ This is the version for the current nightly build.  It includes all work-in-prog
 Current work in this version includes:
 * Enhance Quantity model to preserve the unit used in creating the value
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
-* Rename QuantityCompanion to Dimension
-* Rename Quantity.valueUnit to unit
-* Add dimension value to Quantity
+* Rename `QuantityCompanion` to `Dimension`
+* Rename `Quantity.valueUnit` to `unit`
+* Rename `MassFlowRate` to `MassFlow`
+* Rename `VolumeFlowRate` to `VolumeFlow`
+* Add `dimension` value to Quantity
 * Improvements to `TimeIntegral` and `TimeDerivative` traits
 * Addition of `TimeSquared`, an intermediate non-quantity value, and `SecondTimeDerivative`, `SecondTimeIntegral` traits, all in support of second order time derivatives conversions.
 * Addition of `Acceleration.analyze()` method - a candidate for a generic SecondTimeDerivative feature.
 * Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * vVelocity yielding an `Energy` value.
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
-* Addition of `MassFlowRate` units `PoundsPerSecond` and `KilopoundsPerHour`
+* Addition of `MassFlow` units `PoundsPerSecond` and `KilopoundsPerHour`
 * Normalize `Temperature` model
 * Enhance to `UnitOfMeasure` model to include primaryUnit and siUnit
 * Simplify Json Serializers in `experimental.test`
 * Removed redundant `toString` methods from a few classes
 * Update `Length`/`Area`/`Volume` operations to be unit-sensitive
 * Rename `CubicMiles` to `CubicUsMiles`
+* Modify constants to use Exp notation where appropriate
+* Update Scala versions to 2.11.6 and 2.10.5
+
 
 
 #### Migration Notes
