@@ -1,5 +1,5 @@
 ### 0.5.2-SNAPSHOT
-Last Updated: April 25, 2015
+Last Updated: April 26, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
