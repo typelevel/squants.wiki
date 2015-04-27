@@ -18,6 +18,7 @@ Current work in this version includes:
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
 * Addition of `MassFlow` units `PoundsPerSecond` and `KilopoundsPerHour`
+* Addition of `Dimensionless` unit `Percent`
 * Normalize `Temperature` model
 * Enhance to `UnitOfMeasure` model to include primaryUnit and siUnit
 * Simplify Json Serializers in `experimental.test`
@@ -26,8 +27,6 @@ Current work in this version includes:
 * Rename `CubicMiles` to `CubicUsMiles`
 * Modify constants to use Exp notation where appropriate
 * Update Scala versions to 2.11.6 and 2.10.5
-
-
 
 #### Migration Notes
 The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` will only affect user code where new `Quantity` or `UnitOfMeasure` types have been created.  That code should only need to be updated to reflect the new names.  Code that only uses built-in quantities and units should not be affected.
