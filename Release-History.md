@@ -28,6 +28,10 @@ Current work in this version includes:
 * Modify constants to use Exp notation where appropriate
 * Update Scala versions to 2.11.6 and 2.10.5
 * Add support for converting `Quantity` values to a `Tuple2` and initializing a `Quantity` from a Tuple.
+* Addition of `PressureChange` dimension
+* Correction of `Bars` / `Pascals` conversion factor
+
+Thanks to Steve Barham for his contributions.
 
 #### Migration Notes
 The change from `UnitMultipler/multiplier` -> `UnitConverter/conversionFactor` will only affect user code where new `Quantity` or `UnitOfMeasure` types have been created.  That code should only need to be updated to reflect the new names.  Code that only uses built-in quantities and units should not be affected.
