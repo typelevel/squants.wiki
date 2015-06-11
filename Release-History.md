@@ -1,9 +1,15 @@
-### 0.5.2-SNAPSHOT
-Last Updated: April 26, 2015
+### 0.6.0-SNAPSHOT
+Last Updated: June 11, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
+
+***
+
+### 0.5.3 (Current Release)
+June 11, 2015
+
 * Enhance Quantity model to preserve the unit used in creating the value
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
 * Rename `QuantityCompanion` to `Dimension`
@@ -16,8 +22,10 @@ Current work in this version includes:
 * Addition of `Acceleration.analyze()` method - a candidate for a generic SecondTimeDerivative feature.
 * Addition of `KineticEnergy` method which takes `Mass` and `Velocity` and applies the conversion (Mass, Velocity) => 1/2(Mass * Velocity * Velocity) yielding an `Energy` value.
 * Addition of `KineticEnergy` method which takes `Mass` and `Momentum` and applies the conversion (Mass, Momentum) => Momentum / (2 * Mass), yielding an `Energy` value.
+* Addition of `Mass` units `Kilopounds` and `Megapounds`
 * Addition of `PowerRamp` units `WattsPerMinute` and `KilowattsPerMinutes`
-* Addition of `MassFlow` units `PoundsPerSecond` and `KilopoundsPerHour`
+* Addition of `MassFlow` units `PoundsPerSecond`, `PoundsPerHour`, `KilopoundsPerHour` and `MegapoundsPerHour`
+* Addition of `VolumeFlow` unit `CubicFeetPerHour`
 * Addition of `Dimensionless` unit `Percent`
 * Normalize `Temperature` model
 * Enhance to `UnitOfMeasure` model to include primaryUnit and siUnit
@@ -46,7 +54,7 @@ The update to the Quantity model - to preserve the unit used when creating, and 
 
 ***
 
-### 0.4.2 (Current Release)
+### 0.4.2
 July 6, 2014
 
 ##### Improvements to Market
