@@ -5,6 +5,10 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 Current work in this version includes:
 
+* Addition of Storage dimension
+
+Thanks to Derek Morr for his contributions.
+
 ***
 
 ### 0.5.3 (Current Release)
