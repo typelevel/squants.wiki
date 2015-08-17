@@ -1,13 +1,19 @@
-### 0.6.0-SNAPSHOT
-Last Updated: June 11, 2015
+### 0.6.1-SNAPSHOT
+Last Updated: Aug 17, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
 
 * Addition of Storage dimension
+* Integration with Scala.js
 
-Thanks to Derek Morr for his contributions.
+Thanks to Derek Morr and Rmihael for their contributions.
+
+#### Migration Notes
+With the integration of Scala.js, the library needed to be broken down into a few sub projects. This requires a slight change to how the console needs to be loaded.  The correct command is now:
+
+```sbt squantsJVM/console```
 
 ***
 
