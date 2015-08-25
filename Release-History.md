@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Aug 17, 2015
+Last Updated: Aug 25, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -7,13 +7,17 @@ Current work in this version includes:
 
 * Addition of Storage dimension
 * Integration with Scala.js
+* Improvements to Vectors including `map` methods and better typing and dimensional conversions
+* Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
 
-Thanks to Derek Morr and Rmihael for their contributions.
+Thanks to Derek Morr (Storage) and Rmihael (Scala.js) for their contributions.
 
 #### Migration Notes
 With the integration of Scala.js, the library needed to be broken down into a few sub projects. This requires a slight change to how the console needs to be loaded.  The correct command is now:
 
 ```sbt squantsJVM/console```
+
+The improvements to Vectors also removed the various experiments for dimensional conversion. These improvements are significant but still contain experimental API features which are subject to change.
 
 ***
 
