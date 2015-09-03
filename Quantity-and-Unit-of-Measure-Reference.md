@@ -48,9 +48,7 @@
 |        |Length|Nanometers, Microns, Millimeters, Centimeters, Decimeters, **Meters**, Decameters, Hectometers, Kilometers, Inches, Feet, Yards, UsMiles, InternationalMiles, NauticalMiles, AstronomicalUnits, LightYears|
 |        |SolidAngle|SquareRadians|
 |        |Volume|CubicMeters, Litres, Nanolitres, Microlitres, Millilitres, Centilitres, Decilitres, Hectolitres, CubicUsMiles, CubicYards, CubicFeet, CubicInches, UsGallons, UsQuarts, UsPints, UsCups, FluidOunces, Tablespoons, Teaspoons|
-|storate |Storage|**Bytes**, Kilobytes, Kibibytes, Megabytes, Mebibytes,
-    Gigabytes, Gibibytes, Terabytes, Tebibytes, Petabytes, Pebibytes,
-    Exabytes, Exbibytes, Zettabytes, Zebibytes, Yottabytes, Yobibytes|
+|storage |Storage|Bytes, Kilobytes, Kibibytes, Megabytes, Mebibytes, Gigabytes, Gibibytes, Terabytes, Tebibytes, Petabytes, Pebibytes, Exabytes, Exbibytes, Zettabytes, Zebibytes, Yottabytes, Yobibytes|
 |thermal |Temperature|**Kelvin**, Celsius, Fahrenheit|
 |        |ThermalCapacity|JoulesPerKelvin|
 |time    |Frequency|Hertz, Kilohertz, Megahertz, Gigahertz, Terahertz, RevolutionsPerMinute|
