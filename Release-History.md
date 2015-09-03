@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Aug 25, 2015
+Last Updated: Sep 3, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -9,6 +9,8 @@ Current work in this version includes:
 * Integration with Scala.js
 * Improvements to Vectors including `map` methods and better typing and dimensional conversions
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
+* Addition of Time unit Nanoseconds
+* Improve conversions to and from Time and scala.Duration to preserve units.
 
 Thanks to Derek Morr (Storage) and Rmihael (Scala.js) for their contributions.
 
