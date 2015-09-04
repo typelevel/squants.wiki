@@ -11,8 +11,10 @@ Current work in this version includes:
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
 * Addition of Time unit Nanoseconds
 * Improve conversions to and from Time and scala.Duration to preserve units.
+* Addition of Velocity unit KilometersPerSecond 
+* Fixed an issue with the KilometersPerHour unit.
 
-Thanks to Derek Morr (Storage) and Rmihael (Scala.js) for their contributions.
+Thanks to Derek Morr, Rmihael and Florian Nussberger for their contributions.
 
 #### Migration Notes
 With the integration of Scala.js, the library needed to be broken down into a few sub projects. This requires a slight change to how the console needs to be loaded.  The correct command is now:
