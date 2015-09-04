@@ -5,14 +5,14 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 Current work in this version includes:
 
-* Addition of Storage dimension
+* Addition of `Storage` dimension
 * Integration with Scala.js
 * Improvements to Vectors including `map` methods and better typing and dimensional conversions
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
-* Addition of Time unit Nanoseconds
-* Improve conversions to and from Time and scala.Duration to preserve units.
-* Addition of Velocity unit KilometersPerSecond 
-* Fixed an issue with the KilometersPerHour unit.
+* Addition of `Time` unit `Nanoseconds`
+* Improve conversions to and from `Time` and `scala.concurrent.Duration` to preserve units.
+* Addition of `Velocity` unit `KilometersPerSecond` 
+* Fixed an issue with the `KilometersPerHour` unit.
 
 Thanks to Derek Morr, Rmihael and Florian Nussberger for their contributions.
 
