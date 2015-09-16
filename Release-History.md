@@ -8,9 +8,10 @@ Current work in this version includes:
 * Addition of `Storage` dimension
 * Integration with Scala.js
 * Improvements to Vectors including 
-  * `map` methods and better typing and dimensional conversions
-  * `angle` and `polar` methods for extracting the polar coordinates
+  * add `map` methods 
+  * add `angle` and `polar` methods for extracting the polar coordinates
   * rename to `SVector` with a factory methods for Double and Quantity based Vectors
+  * better typing and dimensional conversions
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
 * Addition of `Time` unit `Nanoseconds`
 * Improve conversions to and from `Time` and `scala.concurrent.Duration` to preserve units.
