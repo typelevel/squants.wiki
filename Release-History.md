@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Sep 3, 2015
+Last Updated: Sep 16, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
