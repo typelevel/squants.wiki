@@ -7,7 +7,10 @@ Current work in this version includes:
 
 * Addition of `Storage` dimension
 * Integration with Scala.js
-* Improvements to Vectors including `map` methods and better typing and dimensional conversions
+* Improvements to Vectors including 
+  * `map` methods and better typing and dimensional conversions
+  * `angle` and `polar` methods for extracting the polar coordinates
+  * rename to `SVector` with a factory methods for Double and Quantity based Vectors
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
 * Addition of `Time` unit `Nanoseconds`
 * Improve conversions to and from `Time` and `scala.concurrent.Duration` to preserve units.
@@ -21,6 +24,7 @@ With the integration of Scala.js, the library needed to be broken down into a fe
 
 ```sbt squantsJVM/console```
 
+Vector has been renamed to SVector and now provides the factory methods for both Quantity and Double based vectors. User code that creates vectors should be modified to use this factory.
 The improvements to Vectors also removed the various experiments for dimensional conversion. These improvements are significant but still contain experimental API features which are subject to change.
 
 ***
