@@ -23,5 +23,51 @@ length.value.isInstanceOf[BigDecimal] should be(true)
 Type inference should allow existing code, which uses Double, to continue working as expected.
 
 ## Implementation
-The implementation required to solve what this SQUIP attempts to address is currently being researched.  Initial research suggest that it will not be as simple as just replacing Double with a type parameter.
+The implementation required to solve what this SQUIP attempts to address is currently being researched.   Type Classes will likely be part of the solution.  Some pseudocode:
 
+```scala
+// Define the Type Class root trait
+trait SquantsNumeric[N] {
+  // define numeric operations required by Squants
+  def plus(x: N, y: N)
+  def times(x: N, y: N)
+  ...
+}
+
+// Define Type Classes for specific types
+trait SquantsDouble extends SquantsNumeric[Double] {
+  // implement operations for a Double
+  def plus(x: Double, y: Double) = x + y
+  ...
+}
+
+trait SquantsBigDecimal extends SquantsNumeric[BigDecimal] {
+  // implement operations for a BigDecimal
+  def plus(x: BigDecimal, y: BigDecimal) = x + y
+}
+
+...
+
+// Quantity is updated to accept generic with SquantsNumeric Type Class
+abstract class Quantity[A <: Quantity[A, N], N](implicit val num: SquantsNumeric[N]) { self A: =>
+  def value: N
+  def unit: UnitOfMeasure[Quantity[A, _]]
+
+  // apply numeric operations using the Type Class
+  def plus(that: A) = unit(num.add(this.value, that.value))
+}
+
+...
+// Specific types are updated to accept generic types with defined Type Class
+class Length[N](val value: N, val unit: LengthUnit)(implicit num: SquantsNumeric[N]) extends Quantity[N, Length] {
+  // apply numeric operation using the Type Class
+  def *(that: Length): Area = SquareMeters(num.times(this.toMeters, that.toMeters))
+  ...
+}
+
+...
+
+// User code
+val lengthD = Meters(10.0)  // creates Length[Double] == 10.0 m
+val lengthB = Meters(BigDecimal(10.0)) // creates Length[BigDecimal] == 10.0 m
+```
