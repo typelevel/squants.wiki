@@ -46,6 +46,11 @@ trait SquantsBigDecimal extends SquantsNumeric[BigDecimal] {
   def plus(x: BigDecimal, y: BigDecimal) = x + y
 }
 
+trait SquantsSpireRational extends SquantsNumeric[Rational] {
+  // implement operation for a spire.Rational
+  def plus(x: Rational, y: Rational) = x + y
+}
+
 ...
 
 // Quantity is updated to accept generic with SquantsNumeric Type Class
@@ -70,4 +75,17 @@ class Length[N](val value: N, val unit: LengthUnit)(implicit num: SquantsNumeric
 // User code
 val lengthD = Meters(10.0)  // creates Length[Double] == 10.0 m
 val lengthB = Meters(BigDecimal(10.0)) // creates Length[BigDecimal] == 10.0 m
+val lengthR = Meters(r"10.0") // creates Length[Rational] = 10.0 m
+lengthD.toMeters // returns 10.0d
+lengthB.toMeters // returns BigDecimal(10.0)
+lengthR.toMeters // return r"10.0"
+
+// The following would clearly be OK
+val sum = Meters(10.0) + Meters(10.0)  // returns Length[Double] == 20.0 m
+
+// However, to support for this
+val sum = Meters(10.0) + Meters(r"10.0") // returns Length[Double] = 20.0 m
+// or
+val sum = Meters(r"10.0") + Meters(10.0) // returns Length[Rational] = 20.0 m
+// may require some operations across type classes or at least a conversion between them
 ```
