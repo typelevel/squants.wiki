@@ -8,3 +8,5 @@ The following features and improvements are planned for the 1.0 release
 * JSON Marshalling Support perhaps with a companion project or two for specific bindings (ie, squants-json4s) - [Issue #22](https://github.com/garyKeorkunian/squants/issues/22) 
 * Enhance documentation and support presence
 * Typesafe Activator Sample Project / Template
+* Review the potential of using macros to reduce boiler plate around unit definitions
+
