@@ -73,19 +73,19 @@ class Length[N](val value: N, val unit: LengthUnit)(implicit num: SquantsNumeric
 ...
 
 // User code
-val lengthD = Meters(10.0)  // creates Length[Double] == 10.0 m
-val lengthB = Meters(BigDecimal(10.0)) // creates Length[BigDecimal] == 10.0 m
-val lengthR = Meters(r"10.0") // creates Length[Rational] = 10.0 m
-lengthD.toMeters // returns 10.0d
-lengthB.toMeters // returns BigDecimal(10.0)
-lengthR.toMeters // return r"10.0"
+val lengthD = Kilometers(10.0)  // creates Length[Double] == 10.0 km
+val lengthB = Kilometers(BigDecimal(10.0)) // creates Length[BigDecimal] == 10.0 km
+val lengthR = Kilometers(r"10.0") // creates Length[Rational] = 10.0 km
+lengthD.toMeters // returns 10000.0d
+lengthB.toMeters // returns BigDecimal(10000.0)
+lengthR.toMeters // return r"10000.0"
 
 // The following would clearly be OK
 val sum = Meters(10.0) + Meters(10.0)  // returns Length[Double] == 20.0 m
 
-// However, to support for this
+// However, to support this
 val sum = Meters(10.0) + Meters(r"10.0") // returns Length[Double] = 20.0 m
 // or
 val sum = Meters(r"10.0") + Meters(10.0) // returns Length[Rational] = 20.0 m
-// may require some operations across type classes or at least a conversion between them
+// will require a conversion between from type to another.
 ```
