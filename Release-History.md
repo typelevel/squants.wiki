@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Sep 16, 2015
+Last Updated: Sep 30, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -14,9 +14,10 @@ Current work in this version includes:
   * better typing and dimensional conversions
 * Addition of `Quantity.map` useful for mapping over underlying value without changing the type or units
 * Addition of `Time` unit `Nanoseconds`
-* Improve conversions to and from `Time` and `scala.concurrent.Duration` to preserve units.
+* Improve conversions to and from `Time` and `scala.concurrent.Duration` to preserve units
 * Addition of `Velocity` unit `KilometersPerSecond` 
-* Fixed an issue with the `KilometersPerHour` unit.
+* Fixed an issue with the `KilometersPerHour` unit
+* Added ability to initialize Quantities from strings in exponential format
 
 Thanks to Derek Morr, Rmihael and Florian Nussberger for their contributions.
 
