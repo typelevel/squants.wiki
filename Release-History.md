@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Oct 1, 2015
+Last Updated: Oct 10, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -19,6 +19,9 @@ Current work in this version includes:
 * Fixed an issue with the `KilometersPerHour` unit
 * Added ability to initialize Quantities from strings in exponential format
 * Addition of `Area.squareRoot` and `Volume.cubeRoot`, each returning a Length
+* Addition of `Length` unit `Angstroms`
+* Addition of `Energy` unit `Ergs`
+* Addition of `Power` unit `ErgsPerSecond`
 
 Thanks to Derek Morr, Rmihael and Florian Nussberger for their contributions.
 
