@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Oct 10, 2015
+Last Updated: Oct 14, 2015
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -22,6 +22,7 @@ Current work in this version includes:
 * Addition of `Length` unit `Angstroms`
 * Addition of `Energy` unit `Ergs`
 * Addition of `Power` unit `ErgsPerSecond`
+* Working prototype of generic number support (in `squants.experimental` in the test code)
 
 Thanks to Derek Morr, Rmihael and Florian Nussberger for their contributions.
 
@@ -32,6 +33,8 @@ With the integration of Scala.js, the library needed to be broken down into a fe
 
 Vector has been renamed to SVector and now provides the factory methods for both Quantity and Double based vectors. User code that creates vectors should be modified to use this factory.
 The improvements to Vectors also removed the various experiments for dimensional conversion. These improvements are significant but still contain experimental API features which are subject to change.
+
+The support for generic numbers will exist only in test code for the project until we move on to 0.7.x development.  Prior to that change, a 0.6.x release will be cut that will based on the old (Double) model.  The goal will be to fully implement this feature during 0.7.x development.
 
 ***
 
