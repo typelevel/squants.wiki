@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Oct 14, 2015
+Last Updated: Feb 9, 2016
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -24,8 +24,9 @@ Current work in this version includes:
 * Addition of `Power` unit `ErgsPerSecond`
 * Update of INR currency symbol to `₹`
 * Working prototype of generic number support (in `squants.experimental` in the test code)
+* Add GitHub source code links to scaladocs
 
-Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran and Gia Bảo for their contributions.
+Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran, Gia Bảo and Josh Lemer for their contributions.
 
 #### Migration Notes
 With the integration of Scala.js, the library needed to be broken down into a few sub projects. This requires a slight change to how the console needs to be loaded.  The correct command is now:
