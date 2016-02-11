@@ -25,8 +25,9 @@ Current work in this version includes:
 * Update of INR currency symbol to `₹`
 * Working prototype of generic number support (in `squants.experimental` in the test code)
 * Add GitHub source code links to scaladocs
+* Addition of `AreaDensity` units `GramsPerSquareCentimeter` and `KilogramsPerHectare`
 
-Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran, Gia Bảo and Josh Lemer for their contributions.
+Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran, Gia Bảo, Josh Lemer and Dave DeCaprio for their contributions.
 
 #### Migration Notes
 With the integration of Scala.js, the library needed to be broken down into a few sub projects. This requires a slight change to how the console needs to be loaded.  The correct command is now:
