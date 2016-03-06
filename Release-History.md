@@ -1,11 +1,11 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Feb 9, 2016
+Last Updated: Mar 5, 2016
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
 Current work in this version includes:
 
-* Addition of `Storage` dimension
+* Addition of `Information` and `DataRate` dimension
 * Integration with Scala.js
 * Improvements to Vectors including 
   * add `map` methods 
@@ -38,6 +38,8 @@ Vector has been renamed to SVector and now provides the factory methods for both
 The improvements to Vectors also removed the various experiments for dimensional conversion. These improvements are significant but still contain experimental API features which are subject to change.
 
 The support for generic numbers will exist only in test code for the project until we move on to 0.7.x development.  Prior to that change, a 0.6.x release will be cut that will based on the old (Double) model.  The goal will be to fully implement this feature during 0.7.x development.
+
+The new dimension `Information` was originally called `Storage`.
 
 ***
 
