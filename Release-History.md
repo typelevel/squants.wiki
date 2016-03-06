@@ -5,7 +5,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 Current work in this version includes:
 
-* Addition of `Information` and `DataRate` dimension
+* Addition of `Information` and `DataRate` dimensions
 * Integration with Scala.js
 * Improvements to Vectors including 
   * add `map` methods 
