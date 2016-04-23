@@ -1,5 +1,5 @@
 ### 0.6.1-SNAPSHOT
-Last Updated: Mar 5, 2016
+Last Updated: Apr 22, 2016
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
@@ -26,6 +26,7 @@ Current work in this version includes:
 * Working prototype of generic number support (in `squants.experimental` in the test code)
 * Add GitHub source code links to scaladocs
 * Addition of `AreaDensity` units `GramsPerSquareCentimeter` and `KilogramsPerHectare`
+* Removed bogus conversion `Irradiance` / `Power` -> `Area`
 
 Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran, Gia Bảo, Josh Lemer and Dave DeCaprio for their contributions.
 
