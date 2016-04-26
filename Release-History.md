@@ -29,7 +29,7 @@ Current work in this version includes:
 * Removed bogus conversion `Irradiance` / `Power` -> `Area`
 * Addition of `SpectralIrradiance` dimension
 * Addition of `Irradiance` unit `ErgsPerSecondPerSquareCentimeter`
-* Addition of support OSGi
+* Addition of support for OSGi
 
 Thanks to Derek Morr, Rmihael, Florian Nussberger, Ajay Chandran, Gia Bảo, Josh Lemer, Dave DeCaprio and Carlos Quiroz for their contributions.
 
