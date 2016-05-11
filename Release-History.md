@@ -1,9 +1,11 @@
-### 0.6.1-SNAPSHOT
-Last Updated: Apr 22, 2016
+### 0.7.1-SNAPSHOT
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
-Current work in this version includes:
+The main intent of the 0.7 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter. Other improvements will also be considered.
+
+### 0.6.2 (Current Release)
+May 10, 2016
 
 * Addition of `Information` and `DataRate` dimensions
 * Integration with Scala.js
@@ -47,7 +49,7 @@ The new dimension `Information` was originally called `Storage`.
 
 ***
 
-### 0.5.3 (Current Release)
+### 0.5.3 
 June 11, 2015
 
 * Enhance Quantity model to preserve the unit used in creating the value
