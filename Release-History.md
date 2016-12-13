@@ -4,6 +4,11 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 The main intent of the 0.7 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter. Other improvements will also be considered.
 
+* Add [Money]/[Price] in place of [Price]*[Money] - NOTE the former still exists but is marked as deprecated.
+* Add Support for Scala 2.12
+
+Thanks to Szabolcs Berecz and golem131 for their contributions.
+
 ### 0.6.2 (Current Release)
 May 10, 2016
 
