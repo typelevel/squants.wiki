@@ -1,15 +1,23 @@
-### 0.7.1-SNAPSHOT
+### 1.1.0-SNAPSHOT
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
-The main intent of the 0.7 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter. Other improvements will also be considered.
+A possible inclusion on the 1.1.0 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter (under discussion). Other improvements will also be considered
+
+***
+
+### 1.0.0 (Current Release)
+Dec 20, 2016
 
 * Add [Money]/[Price] in place of [Price]*[Money] - NOTE the former still exists but is marked as deprecated.
-* Add Support for Scala 2.12
+* Add Support for Scala 2.12.
+* Moved to the `org.typelevel` organization.
 
 Thanks to Szabolcs Berecz and golem131 for their contributions.
 
-### 0.6.2 (Current Release)
+***
+
+### 0.6.2
 May 10, 2016
 
 * Addition of `Information` and `DataRate` dimensions
