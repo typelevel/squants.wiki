@@ -2,7 +2,11 @@
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
 
-A possible inclusion on the 1.1.0 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter (under discussion). Other improvements will also be considered
+A possible inclusion on the 1.1.0 cycle is to change the underlying `Quantity.value` from Double to a Type Parameter (under discussion). Other improvements will also be considered.
+
+Changes merged:
+
+* Add Rankine to thermal package (PR 161)
 
 ***
 
