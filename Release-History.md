@@ -7,6 +7,7 @@ A possible inclusion on the 1.1.0 cycle is to change the underlying `Quantity.va
 Changes merged:
 
 * Add Rankine to thermal package (PR 161)
+* Add `ceil`, `floor`, and `rint` to Quantity base class (PR 162)
 
 ***
 
