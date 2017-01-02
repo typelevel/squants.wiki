@@ -8,6 +8,7 @@ Changes merged:
 
 * Add Rankine to thermal package (PR 161)
 * Add `ceil`, `floor`, and `rint` to Quantity base class (PR 162)
+* Add Troy mass units (grain, pennyweight, ounce, pound), Carat and Tola (PR 164)
 
 ***
 
