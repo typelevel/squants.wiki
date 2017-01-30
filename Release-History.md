@@ -1,6 +1,11 @@
 ### 1.2.0-SNAPSHOT  (Current Release)
 
-This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux.  
+This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux. 
+
+Changes merged:
+
+* Make AngularVelocity a derivative of Angle (PR 173)
+* Fix typo in ElectricPotential: "mircoVolts" to "microVolts" (PR 175) Note this change technically breaks API backwards compatibility.
 
 ### 1.1.0  (Current Release)
 Jan 9th, 2017
