@@ -7,6 +7,8 @@ Changes merged:
 * Make AngularVelocity a derivative of Angle (PR 173)
 * Fix typo in ElectricPotential: "mircoVolts" to "microVolts" (PR 175) Note this change technically breaks API backwards compatibility.
 
+Thanks to Shadaj Laddad for his contribution.
+
 ### 1.1.0  (Current Release)
 Jan 9th, 2017
 
