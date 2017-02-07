@@ -6,6 +6,7 @@ Changes merged:
 
 * Make AngularVelocity a derivative of Angle (PR 173)
 * Fix typo in ElectricPotential: "mircoVolts" to "microVolts" (PR 175) Note this change technically breaks API backwards compatibility.
+* Properly parse temperatures written in scientific notation (PR 183).
 
 Thanks to Shadaj Laddad for his contribution.
 
