@@ -4,21 +4,21 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 Changes merged:
 
-* Make AngularVelocity a derivative of Angle (PR 173)
-* Fix typo in ElectricPotential: "mircoVolts" to "microVolts" (PR 175) Note this change technically breaks API backwards compatibility.
-* Properly parse temperatures written in scientific notation (PR 183).
+* Make AngularVelocity a derivative of Angle ([PR 173](https://github.com/typelevel/squants/pull/173))
+* Fix typo in ElectricPotential: "mircoVolts" to "microVolts" ([PR 175](https://github.com/typelevel/squants/pull/175)) Note this change technically breaks API backwards compatibility.
+* Properly parse temperatures written in scientific notation ([PR 183](https://github.com/typelevel/squants/pull/183)).
 
-Thanks to Shadaj Laddad for his contribution.
+Thanks to Shadaj Laddad and Ian McIntosh for their contributions.
 
 ### 1.1.0  (Current Release)
 Jan 9th, 2017
 
 Changes merged:
 
-* Add Rankine to thermal package (PR 161)
-* Add `ceil`, `floor`, and `rint` to Quantity base class (PR 162)
-* Add Troy mass units (grain, pennyweight, ounce, pound), Carat and Tola (PR 164)
-* Add Stone mass unit (PR 166)
+* Add Rankine to thermal package ([PR 161](https://github.com/typelevel/squants/pull/161))
+* Add `ceil`, `floor`, and `rint` to Quantity base class ([PR 162](https://github.com/typelevel/squants/pull/162))
+* Add Troy mass units (grain, pennyweight, ounce, pound), Carat and Tola ([PR 164](https://github.com/typelevel/squants/pull/164))
+* Add Stone mass unit ([PR 166](https://github.com/typelevel/squants/pull/166))
 
 ***
 
