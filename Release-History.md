@@ -8,6 +8,7 @@ Changes merged:
 * Fix typo in ElectricPotential: "mi**rc**oVolts" to "mi**cr**oVolts" ([PR 175](https://github.com/typelevel/squants/pull/175)). Note this change technically breaks API backwards compatibility.
 * Properly parse temperatures written in scientific notation ([PR 183](https://github.com/typelevel/squants/pull/183))
 * Don't parse multiple degree symbols (°) in temperature ([PR 190](https://github.com/typelevel/squants/pull/190)). Note this change technically breaks backwards compatibility for data parsing.
+* Support for AcreFeet volume unit ([PR 201] (https://github.com/typelevel/squants/pull/201))
 * Miscellaneous documentation and compiler warning fixes.
 
 Thanks to Shadaj Laddad, Ian McIntosh, and Leif Wickland for their contributions.
