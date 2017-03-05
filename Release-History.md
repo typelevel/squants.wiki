@@ -1,7 +1,8 @@
 ### 1.3.0-SNAPSHOT (Current Development)
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux. 
 
-* Added Parsecs unit ([PR 208[(https://github.com/typelevel/squants/pull/208))
+* Added Parsecs unit ([PR 208](https://github.com/typelevel/squants/pull/208))
+* Added Solar radius, Nominal Solar radius, Solar Luminosity, and Solar Mass ([PR 209](https://github.com/typelevel/squants/pull/209))
 
 ### 1.2.0 (Current Release)
 
