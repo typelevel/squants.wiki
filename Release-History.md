@@ -5,6 +5,8 @@ This is the version for the current nightly build.  It includes all work-in-prog
 * Added Solar radius, Nominal Solar radius, Solar Luminosity, and Solar Mass ([PR 209](https://github.com/typelevel/squants/pull/209))
 * Added Torrs and Standard Atmospheres pressure units ([PR 210](https://github.com/typelevel/squants/pull/210))
 
+Thanks to Doug Hurst for his contribution.
+
 ### 1.2.0 (Current Release)
 
 Changes merged:
