@@ -13,7 +13,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
 * Added Quantity.rounded method ([PR 217](https://github.com/typelevel/squants/pull/217))
 
 #### Migration Notes
-The behavior of the Money.toString method has changed.  It will no longer round the amount to the decimal places defined in the Currency, but the full precision amount.  If you need the amount rounded, consider using the toFormattedString, or the toString(uom: Currency, format: String) method. Another option is to first apply the rounded method before calling toString.
+The behavior of the Money.toString method has changed.  It will no longer round the amount to the decimal places defined in the Currency. It will use the full precision amount.  If you need the amount rounded, consider using the toFormattedString, or the toString(uom: Currency, format: String) method. Another option is to first apply the rounded method before calling toString.
 
 Thanks to Doug Hurst for his contribution.
 
