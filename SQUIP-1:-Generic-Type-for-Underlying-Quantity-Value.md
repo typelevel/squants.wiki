@@ -66,7 +66,7 @@ abstract class Quantity[A <: Quantity[A, N], N](implicit val num: SquantsNumeric
 // Specific types are updated to accept generic types with defined Type Class
 class Length[N](val value: N, val unit: LengthUnit)(implicit num: SquantsNumeric[N]) extends Quantity[N, Length] {
   // apply numeric operation using the Type Class
-  def *(that: Length): Area = SquareMeters(num.times(this.toMeters, that.toMeters))
+  def *(that: Length[N]): Area = SquareMeters(num.times(this.toMeters, that.toMeters))
   ...
 }
 
@@ -87,5 +87,5 @@ val sum = Meters(10.0) + Meters(10.0)  // returns Length[Double] == 20.0 m
 val sum = Meters(10.0) + Meters(r"10.0") // returns Length[Double] = 20.0 m
 // or
 val sum = Meters(r"10.0") + Meters(10.0) // returns Length[Rational] = 20.0 m
-// will require a conversion between from type to another.
+// will require a conversion between from one type to another.
 ```
