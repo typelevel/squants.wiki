@@ -4,6 +4,16 @@ This is the version for the current nightly build.  It includes all work-in-prog
 * Added Parsecs unit ([PR 208](https://github.com/typelevel/squants/pull/208))
 * Added Solar radius, Nominal Solar radius, Solar Luminosity, and Solar Mass ([PR 209](https://github.com/typelevel/squants/pull/209))
 * Added Torrs and Standard Atmospheres pressure units ([PR 210](https://github.com/typelevel/squants/pull/210))
+* Improvements to Money ([PR 217](https://github.com/typelevel/squants/pull/217))
+  * added Money.rounded method
+  * modified Money.toString to return the full precision amount and currency code
+  * fixed Money.toFormattedString to apply proper rounding
+  * added Money.mapAmount method
+  * added Currency.toString method
+* Added Quantity.rounded method ([PR 217](https://github.com/typelevel/squants/pull/217))
+
+#### Migration Notes
+The behavior of the Money.toString method has changed.  It will no longer round the amount to the decimal places defined in the Currency, but the full precision amount.  If you need the amount rounded, consider using the toFormattedString, or the toString(uom: Currency, format: String) method.
 
 Thanks to Doug Hurst for his contribution.
 
