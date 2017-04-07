@@ -1,19 +1,24 @@
 ### 1.3.0-SNAPSHOT (Current Development)
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux. 
 
+#### Changed Merged
+
 * Added Parsecs unit ([PR 208](https://github.com/typelevel/squants/pull/208))
 * Added Solar radius, Nominal Solar radius, Solar Luminosity, and Solar Mass ([PR 209](https://github.com/typelevel/squants/pull/209))
 * Added Torrs and Standard Atmospheres pressure units ([PR 210](https://github.com/typelevel/squants/pull/210))
 * Improvements to Money ([PR 217](https://github.com/typelevel/squants/pull/217))
-  * added Money.rounded method
-  * modified Money.toString to return the full precision amount and currency code
-  * fixed Money.toFormattedString to apply proper rounding
-  * added Money.mapAmount method
-  * added Currency.toString method
-* Added Quantity.rounded method ([PR 217](https://github.com/typelevel/squants/pull/217))
+  * added `Money.rounded` method
+  * modified `Money.toString` to return the full precision amount and currency code
+  * fixed `Money.toFormattedString` to apply proper rounding
+  * added `Money.mapAmount` method
+  * added `Currency.toString` method
+* Added `Quantity.rounded` method ([PR 217](https://github.com/typelevel/squants/pull/217))
+* Stabilized `toString` output for `MoneyContext` and `MoneyNumeric` ([PR 218](https://github.com/typelevel/squants/pull/218))
 
 #### Migration Notes
-The behavior of the `Money.toString` method has changed. It will no longer round the amount to the decimal places defined in the Currency. It will use the full precision amount. If you need the amount rounded use the `toFormattedString` or the `toString(uom: Currency, format: String)` method. Another option is to first apply the rounded method before calling toString.
+* The behavior of the `Money.toString` method has changed. It will no longer round the amount to the decimal places defined in the Currency. It will use the full precision amount. If you need the amount rounded use the `toFormattedString` or the `toString(uom: Currency, format: String)` method. Another option is to first apply the rounded method before calling toString.
+
+* The behavior of the `MoneyContext.toString` and `MoneyNumeric.toString` have also changed. If you have user code that depends on these, please review the format of the new output and adjust your code.
 
 Thanks to Doug Hurst for his contribution.
 
