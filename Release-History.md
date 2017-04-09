@@ -14,6 +14,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
   * added `Currency.toString` method
 * Added `Quantity.rounded` method ([PR 217](https://github.com/typelevel/squants/pull/217))
 * Stabilized `toString` output for `MoneyContext` and `MoneyNumeric` ([PR 218](https://github.com/typelevel/squants/pull/218))
+* Added '*', '/', 'per' to sqauntified numbers to improve frequency support ([PR 213](https://github.com/typelevel/squants/pull/213))
 
 #### Migration Notes
 * The behavior of the `Money.toString` method has changed. It will no longer round the amount to the decimal places defined in the Currency. It will use the full precision amount. If you need the amount rounded use the `toFormattedString` or the `toString(uom: Currency, format: String)` method. Another option is to first apply the rounded method before calling toString.
