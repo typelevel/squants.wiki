@@ -22,7 +22,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 * The behavior of the `MoneyContext.toString` and `MoneyNumeric.toString` have also changed. If you have user code that depends on these, please review the format of the new output and adjust your code.
 
-Thanks to Doug Hurst and Paxelord for their contributions.
+Thanks to Doug Hurst and Philip Axelrod for their contributions.
 
 ### 1.2.0 (Current Release)
 
