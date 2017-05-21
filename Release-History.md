@@ -14,7 +14,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
   * added `Currency.toString` method
 * Added `Quantity.rounded` method ([PR 217](https://github.com/typelevel/squants/pull/217))
 * Stabilized `toString` output for `MoneyContext` and `MoneyNumeric` ([PR 218](https://github.com/typelevel/squants/pull/218))
-* Added '*', '/', 'per' to squantified numbers to improve frequency support ([PR 213](https://github.com/typelevel/squants/pull/213))
+* Added `*`, `/`, `per` to squantified numbers to improve frequency support ([PR 213](https://github.com/typelevel/squants/pull/213))
 * Added rotational dynamics units (MomentOfInertia, AngularAcceleration, Torque) ([PR 227](https://github.com/typelevel/squants/pull/227))
 * Added `UnitGroup` ([PR 234](https://github.com/typelevel/squants/pull/234) and [PR 235](https://github.com/typelevel/squants/pull/235))
 * Support scala-native ([PR 238](https://github.com/typelevel/squants/pull/238))
