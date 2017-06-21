@@ -1,7 +1,16 @@
-### 1.3.0-SNAPSHOT (Current Development)
+### 1.4.0-SNAPSHOT (Current Development)
+
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux. 
 
-#### Changes Merged
+#### Changes merged:
+
+* Improvements to precision of Money operations ([PR 268](https://github.com/typelevel/squants/pull/268))
+
+
+### 1.3.0 (Current Release)
+May 20, 2017
+
+#### Changes merged:
 
 * Added Parsecs unit ([PR 208](https://github.com/typelevel/squants/pull/208))
 * Added Solar radius, Nominal Solar radius, Solar Luminosity, and Solar Mass ([PR 209](https://github.com/typelevel/squants/pull/209))
@@ -28,9 +37,9 @@ This is the version for the current nightly build.  It includes all work-in-prog
 
 Thanks to Doug Hurst and Philip Axelrod for their contributions.
 
-### 1.2.0 (Current Release)
+### 1.2.0
 
-Changes merged:
+#### Changes merged:
 
 * Make AngularVelocity a derivative of Angle ([PR 173](https://github.com/typelevel/squants/pull/173))
 * Fix typo in ElectricPotential: "mi**rc**oVolts" to "mi**cr**oVolts" ([PR 175](https://github.com/typelevel/squants/pull/175)). Note this change technically breaks API backwards compatibility.
@@ -44,7 +53,7 @@ Thanks to Shadaj Laddad, Ian McIntosh, and Leif Wickland for their contributions
 ### 1.1.0
 Jan 9th, 2017
 
-Changes merged:
+#### Changes merged:
 
 * Add Rankine to thermal package ([PR 161](https://github.com/typelevel/squants/pull/161))
 * Add `ceil`, `floor`, and `rint` to Quantity base class ([PR 162](https://github.com/typelevel/squants/pull/162))
@@ -56,6 +65,8 @@ Changes merged:
 ### 1.0.0
 Dec 20, 2016
 
+#### Changes merged:
+
 * Add [Money]/[Price] in place of [Price]*[Money] - NOTE the former still exists but is marked as deprecated.
 * Add Support for Scala 2.12.
 * Moved to the `org.typelevel` organization.
@@ -66,6 +77,8 @@ Thanks to Szabolcs Berecz and golem131 for their contributions.
 
 ### 0.6.2
 May 10, 2016
+
+#### Changes merged:
 
 * Addition of `Information` and `DataRate` dimensions
 * Integration with Scala.js
@@ -111,6 +124,8 @@ The new dimension `Information` was originally called `Storage`.
 
 ### 0.5.3 
 June 11, 2015
+
+#### Changes merged:
 
 * Enhance Quantity model to preserve the unit used in creating the value
 * Rename `UnitMultiplier` trait to `UnitConverter`, the `multiplier` field to `conversionFactor`, and set access level of all fields to protected (see Migration notes)
@@ -159,6 +174,8 @@ The update to the Quantity model - to preserve the unit used when creating, and 
 ### 0.4.2
 July 6, 2014
 
+#### Changes merged:
+
 ##### Improvements to Market
 * Add `Price.in` method for directly converting a price to a different currency
 * Add `Price.toString(unit)` method to support formatting in a specific unit
@@ -203,6 +220,8 @@ This reduction of all types to a single underlying value has resulted in some lo
 ### 0.3.3
 April 22, 2014
 
+#### Changes merged:
+
 * Add the `approx` method and corresponding `=~` and `~=` operators
 * Refactor equals implementation to support proper comparisons with null values
 * Add conversions for all Quantity types to console initialCommands.
@@ -226,6 +245,8 @@ Migration Note - The unit `Milliliters` has been renamed to `Millilitres`, which
 April 6, 2014
 
 This is the first "pre-release" version.  It includes many features
+
+#### Changes merged:
 
 * Over 50 Quantity Types
 * Over 180 Units of Measure
