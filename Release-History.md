@@ -7,6 +7,7 @@ This is the version for the current nightly build.  It includes all work-in-prog
 * Improvements to precision of Money operations ([PR 268](https://github.com/typelevel/squants/pull/268))
 * Added an implicit conversion from Dimensionless to Double to allow Dimensionless values to be used in places that require a Double ([PR 267](https://github.com/typelevel/squants/pull/267/files))
 * Added Permeability quantity ([PR 271](https://github.com/typelevel/squants/pull/271))
+* Add mm/s (velocity), mm/s^2 (acceleration), ng (mass) ([PR 290](https://github.com/typelevel/squants/pull/290))
 
 
 ### 1.3.0 (Current Release)
