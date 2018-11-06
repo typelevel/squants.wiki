@@ -1,9 +1,21 @@
-### 1.4.0-SNAPSHOT (Current Development)
+### 1.5.0-SNAPSHOT (Current Development)
 
 This is the version for the current nightly build.  It includes all work-in-progress since the last release version.  It may include experimental and other features that are in a state of flux. 
 
 #### Changes merged:
 
+### 1.4.0 (Current Release)
+Nov 6, 2018
+
+#### Changes merged:
+
+* Add support for {Gibi|Mebi|Kilo|etc}bits [PR 304](https://github.com/typelevel/squants/pull/304))
+* Inches of Mercury unit of Pressure [PR 313](https://github.com/typelevel/squants/pull/313))
+* Add a regression test for #311 [PR 312](https://github.com/typelevel/squants/pull/312))
+* Fix Quantity hashcode method. [PR 307](https://github.com/typelevel/squants/pull/307))
+* Added very large units of length: kpc, Mpc, Gpc [PR 303](https://github.com/typelevel/squants/pull/303))
+* Add ZAR and NAD to defaultCurrencySet [PR 295](https://github.com/typelevel/squants/pull/295))
+* Add currencies ZAR and NAD. Add MoneyContext.withAdditionalCurrencies  [PR 294](https://github.com/typelevel/squants/pull/294))
 * Improvements to precision of Money operations ([PR 268](https://github.com/typelevel/squants/pull/268))
 * Added an implicit conversion from Dimensionless to Double to allow Dimensionless values to be used in places that require a Double ([PR 267](https://github.com/typelevel/squants/pull/267/files))
 * Added Permeability quantity ([PR 271](https://github.com/typelevel/squants/pull/271))
